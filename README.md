@@ -57,3 +57,6 @@
 </table>
 <small>Scenario F can also include the other two combinations of missing modalities.</small>
 </div>
+
+
+Fail GitHub restricts CSS
